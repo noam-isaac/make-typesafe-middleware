@@ -24,7 +24,7 @@
 	"scripts": {
 		"start": "nodemon --watch src --exec \"tsc && yalc push --changed || exit 1\" -e ts",
 		"build": "tsc",
-		"typecheck": "tsc --noEmit",
+		"typecheck": "tsc --noEmit && tsc --noEmit -p tsconfig.zod3.json",
 		"lint": "concurrently \"eslint src\" \"prettier --check .\"",
 		"release": "changeset publish"
 	},
@@ -44,7 +44,8 @@
 		"prettier": "^2.8.4",
 		"typescript": "^5.9.3",
 		"yalc": "1.0.0-pre.53",
-		"zod": "^3.20.6"
+		"zod": "^4.6.6",
+		"zod3": "npm:zod@3.25.76"
 	},
 	"peerDependencies": {
 		"@types/express": "4.x.x",

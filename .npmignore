@@ -4,3 +4,4 @@ tsconfig.json
 eslint.config.js
 .prettierrc.js
 .prettierignore
+tsconfig.zod3.json
