@@ -1,7 +1,6 @@
 **/.github
 .gitignore
 tsconfig.json
-.eslintrc.js
-.eslintignore
+eslint.config.js
 .prettierrc.js
 .prettierignore
