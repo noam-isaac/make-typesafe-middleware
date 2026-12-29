@@ -25,7 +25,7 @@
 		"start": "nodemon --watch src --exec \"tsc && yalc push --changed || exit 1\" -e ts",
 		"build": "tsc",
 		"typecheck": "tsc --noEmit",
-		"lint": "concurrently \"eslint \"**/*.ts\"\" \"prettier --check .\"",
+		"lint": "concurrently \"eslint src\" \"prettier --check .\"",
 		"release": "changeset publish"
 	},
 	"devDependencies": {
